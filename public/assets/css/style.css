@@ -10,24 +10,17 @@
   --navy-mid:     #0a1628;
   --navy-light:   #0f2040;
   --navy-card:    #0d1f3c;
-  --navy-border:  rgba(255,255,255,0.07);
 
   --neon:         #00d4ff;
   --neon-dim:     rgba(0,212,255,0.15);
   --neon-border:  rgba(0,212,255,0.25);
-  --electric:     #0ea5e9;
-  --yellow-led:   #ffe066;
 
-  --white:        #ffffff;
   --text-main:    #e8f4ff;
   --text-muted:   #7a9bb5;
   --text-faint:   #3d5a70;
 
   --glow-xs: 0 0 8px  rgba(0,212,255,0.45);
   --glow-sm: 0 0 16px rgba(0,212,255,0.45), 0 0 30px rgba(0,212,255,0.25);
-  --glow-md: 0 0 25px rgba(0,212,255,0.5),  0 0 60px rgba(0,212,255,0.3);
-  --glow-white: 0 0 8px #fff, 0 0 18px rgba(255,255,255,0.5);
-  --glow-text:  0 0 7px #fff, 0 0 12px rgba(255,255,255,0.7);
 
   --r-sm: 8px;
   --r-md: 12px;
@@ -36,7 +29,6 @@
   --r-2xl: 32px;
 
   --ease: all 0.3s ease;
-  --ease-slow: all 0.55s ease;
   --header-h: 76px;
 }
 
@@ -66,7 +58,6 @@ input,textarea,select,button { font-family:inherit; }
 
 /* ---- SECCIONES ---- */
 .section       { padding: 5.5rem 0; }
-.section-sm    { padding: 4rem 0; }
 
 .eyebrow {
   display: block;
@@ -119,28 +110,6 @@ input,textarea,select,button { font-family:inherit; }
 .btn-primary:hover {
   background: #33ddff;
   box-shadow: var(--glow-sm);
-  transform: translateY(-2px);
-}
-.btn-outline {
-  background: transparent;
-  color: var(--neon);
-  border: 1px solid var(--neon-border);
-}
-.btn-outline:hover {
-  background: var(--neon-dim);
-  border-color: var(--neon);
-  box-shadow: var(--glow-xs);
-  transform: translateY(-2px);
-}
-.btn-white {
-  background: rgba(255,255,255,0.12);
-  color: #fff;
-  border: 1px solid rgba(255,255,255,0.3);
-  backdrop-filter: blur(10px);
-}
-.btn-white:hover {
-  background: rgba(255,255,255,0.22);
-  box-shadow: var(--glow-white);
   transform: translateY(-2px);
 }
 .btn-wa {
@@ -218,14 +187,6 @@ input,textarea,select,button { font-family:inherit; }
 .logo:hover img {
   transform: scale(1.03);
 }
-.logo-wordmark {
-  font-size: 1.25rem;
-  font-weight: 800;
-  letter-spacing: -0.5px;
-  line-height: 1;
-}
-.logo-wordmark .w1 { color: var(--yellow-led); text-shadow: 0 0 8px rgba(255,224,102,0.7); }
-.logo-wordmark .w2 { color: var(--neon);       text-shadow: var(--glow-xs); }
 
 /* Nav desktop */
 .main-nav {
@@ -502,9 +463,6 @@ input,textarea,select,button { font-family:inherit; }
   color: var(--neon);
   text-shadow: var(--glow-xs), 0 2px 20px rgba(0, 0, 0, 0.7);
 }
-.hero-title .white-glow {
-  text-shadow: var(--glow-text);
-}
 .hero-desc {
   font-size: clamp(0.88rem, 1.2vw, 0.95rem);
   color: rgba(255, 255, 255, 0.88);
@@ -524,31 +482,6 @@ input,textarea,select,button { font-family:inherit; }
   padding: 0.65rem 1.35rem;
   font-size: 0.88rem;
   box-shadow: 0 4px 18px rgba(0, 0, 0, 0.45);
-}
-
-/* Scroll indicator */
-.scroll-hint {
-  position: absolute;
-  bottom: 1.75rem; left: 50%;
-  transform: translateX(-50%);
-  z-index: 3;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 0.4rem;
-  color: rgba(255,255,255,0.35);
-  font-size: 0.65rem;
-  letter-spacing: 2px;
-  text-transform: uppercase;
-}
-.scroll-line {
-  width: 1px; height: 36px;
-  background: linear-gradient(to bottom, var(--neon), transparent);
-  animation: scrollDrop 2s ease infinite;
-}
-@keyframes scrollDrop {
-  0%,100% { opacity:.3; transform:scaleY(.6); }
-  50%      { opacity:1;  transform:scaleY(1); }
 }
 
 /* Swiper paginación custom */
@@ -608,39 +541,6 @@ input,textarea,select,button { font-family:inherit; }
 .social-row a { font-size: 0.9rem; color: var(--text-muted); }
 .social-row a:hover { color: var(--neon); }
 
-
-
-/* Emergency Badge (UI/UX Pro Max) */
-.emergency-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.6rem;
-  background: rgba(37, 211, 102, 0.12);
-  border: 1px solid rgba(37, 211, 102, 0.35);
-  border-radius: 100px;
-  padding: 0.4rem 1.1rem;
-  font-size: 0.76rem;
-  font-weight: 700;
-  color: #38ef7d;
-  letter-spacing: 0.5px;
-  margin-bottom: 1.2rem;
-  box-shadow: 0 0 15px rgba(37, 211, 102, 0.2);
-}
-.pulse-dot {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: #25d366;
-  box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
-  animation: pulseDot 2s infinite;
-}
-@keyframes pulseDot {
-  0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
-  70% { transform: scale(1); box-shadow: 0 0 0 8px rgba(37, 211, 102, 0); }
-  100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
-}
-
-/* ================================================
 /* ================================================
    SERVICIOS (Grid UI/UX Pro Max)
    ================================================ */
@@ -746,14 +646,6 @@ input,textarea,select,button { font-family:inherit; }
   color: rgba(255, 255, 255, 0.95);
 }
 
-/* Gradientes de fondo por tarjeta de servicio */
-.bg-srv-1 { background: linear-gradient(135deg,#0a1628,#0d2040); }
-.bg-srv-2 { background: linear-gradient(135deg,#091424,#102035); }
-.bg-srv-3 { background: linear-gradient(135deg,#07111f,#0d1f38); }
-.bg-srv-4 { background: linear-gradient(135deg,#0a1628,#091c35); }
-.bg-srv-5 { background: linear-gradient(135deg,#050f1e,#0a1c36); }
-.bg-srv-6 { background: linear-gradient(135deg,#080e20,#0d1a30); }
-
 /* ================================================
    BANNER DESTACADO
    ================================================ */
@@ -839,19 +731,6 @@ input,textarea,select,button { font-family:inherit; }
 .card-trabajo-media img {
   width:100%; height:100%; object-fit:cover;
 }
-.card-trabajo-placeholder {
-  width:100%; height:100%;
-  display:flex; flex-direction:column;
-  align-items:center; justify-content:center;
-  gap: 0.75rem;
-  font-size: 3.5rem;
-  color: rgba(0,212,255,0.2);
-}
-.card-trabajo-placeholder p {
-  font-size: 0.82rem;
-  color: var(--text-faint);
-  letter-spacing: 1px;
-}
 .card-trabajo-info {
   position: absolute; inset:0;
   background: linear-gradient(to top, rgba(2,9,20,0.94) 0%, transparent 55%);
@@ -864,28 +743,6 @@ input,textarea,select,button { font-family:inherit; }
 .card-trabajo:hover .card-trabajo-media { transform:scale(1.05); }
 .card-trabajo h4 { font-size:1rem; font-weight:600; color:#fff; margin-bottom:0.2rem; }
 .card-trabajo span { font-size:0.78rem; color:var(--neon); }
-
-/* ================================================
-   BANNER SOLICITAR SERVICIO
-   ================================================ */
-#banner-servicio {
-  background: linear-gradient(135deg, var(--navy-darkest) 0%, var(--navy-light) 100%);
-  border-top: 1px solid rgba(0,212,255,0.1);
-  border-bottom: 1px solid rgba(0,212,255,0.1);
-}
-.bsrv-inner {
-  display:flex; align-items:center;
-  justify-content:space-between;
-  gap:2.5rem; flex-wrap:wrap;
-}
-.bsrv-text h2 {
-  font-size: clamp(1.65rem,3.5vw,2.6rem);
-  font-weight:800; line-height:1.2;
-  color:#fff; margin-bottom:0.65rem;
-}
-.bsrv-text h2 .accent { color:var(--neon); text-shadow:var(--glow-xs); }
-.bsrv-text p { color:var(--text-muted); font-size:1rem; max-width:480px; line-height:1.7; }
-.bsrv-cta { display:flex; gap:0.75rem; flex-wrap:wrap; align-items:center; flex-shrink:0; }
 
 /* ================================================
    GOOGLE REVIEWS / TESTIMONIOS (ID: 16905383072694696618)
@@ -960,128 +817,6 @@ input,textarea,select,button { font-family:inherit; }
   align-items: center;
   gap: 0.75rem;
   flex-wrap: wrap;
-}
-
-.grid-testimonios {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
-  gap: 1.5rem;
-  margin-top: 2.25rem;
-}
-
-.card-google-review {
-  background: var(--navy-card);
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  border-radius: var(--r-lg);
-  padding: 1.75rem;
-  transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
-  display: flex;
-  flex-direction: column;
-  position: relative;
-  overflow: hidden;
-}
-
-.card-google-review:hover {
-  border-color: rgba(0, 212, 255, 0.35);
-  transform: translateY(-4px);
-  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.5), 0 0 20px rgba(0, 212, 255, 0.1);
-}
-
-.cgr-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  margin-bottom: 0.85rem;
-}
-
-.cgr-user {
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
-}
-
-.cgr-avatar {
-  width: 42px;
-  height: 42px;
-  border-radius: 50%;
-  background: linear-gradient(135deg, #4285F4, #34A853);
-  color: #ffffff;
-  font-weight: 700;
-  font-size: 1.05rem;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
-}
-
-.cgr-name {
-  font-size: 0.95rem;
-  font-weight: 700;
-  color: #ffffff;
-  display: flex;
-  align-items: center;
-  gap: 0.35rem;
-}
-
-.cgr-badge-check {
-  color: #34A853;
-  font-size: 0.82rem;
-}
-
-.cgr-date {
-  font-size: 0.76rem;
-  color: var(--text-muted);
-}
-
-.cgr-google-badge {
-  width: 22px;
-  height: 22px;
-  flex-shrink: 0;
-  opacity: 0.95;
-}
-
-.cgr-stars {
-  color: #fbbc04;
-  font-size: 0.88rem;
-  display: flex;
-  gap: 3px;
-  margin-bottom: 0.85rem;
-}
-
-.cgr-text {
-  font-size: 0.91rem;
-  color: rgba(255, 255, 255, 0.85);
-  line-height: 1.65;
-  flex-grow: 1;
-  margin-bottom: 1.25rem;
-}
-
-.cgr-footer {
-  border-top: 1px solid rgba(255, 255, 255, 0.06);
-  padding-top: 0.85rem;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-}
-
-.cgr-source {
-  font-size: 0.75rem;
-  color: var(--text-muted);
-  display: inline-flex;
-  align-items: center;
-  gap: 0.35rem;
-}
-.cgr-source i { color: #ea4335; }
-
-.cgr-link {
-  font-size: 0.78rem;
-  color: var(--neon);
-  font-weight: 600;
-  transition: var(--ease);
-}
-.cgr-link:hover {
-  text-decoration: underline;
-  color: #fff;
 }
 
 /* ================================================
@@ -1443,54 +1178,6 @@ select.form-control option { background:var(--navy-mid); color:#fff; }
 .form-submit { width:100%; justify-content:center; margin-top:0.5rem; }
 
 /* ================================================
-   SECCIÓN CONTACTO FINAL (Grivelli-style)
-   ================================================ */
-#contacto-final {
-  background: var(--navy-light);
-  border-top:1px solid rgba(0,212,255,0.1);
-}
-.cf-inner {
-  display:flex; gap:3rem; flex-wrap:wrap;
-  align-items:flex-start;
-}
-.cf-icon { font-size:5rem; color:rgba(0,212,255,0.12); flex-shrink:0; }
-.cf-text h2 {
-  font-size:clamp(1.5rem,3vw,2.4rem);
-  font-weight:800; line-height:1.2;
-  color:#fff; margin-bottom:0.75rem;
-}
-.cf-text h2 .accent { color:var(--neon); text-shadow:var(--glow-xs); }
-.cf-text > p { color:var(--text-muted); margin-bottom:1.5rem; max-width:500px; line-height:1.75; }
-.cf-phone {
-  font-size:1.5rem; font-weight:800;
-  margin-bottom:0.75rem;
-  display:flex; align-items:center; gap:0.5rem;
-}
-.cf-phone a { color:#fff; }
-.cf-phone a:hover { color:var(--neon); }
-.cf-phone i { color:var(--neon); font-size:1.2rem; }
-
-.cf-email {
-  display:inline-flex; align-items:center; gap:0.5rem;
-  font-size:1rem; font-weight:500;
-  color:#fff; margin-bottom:1.75rem;
-}
-.cf-email i  { color:var(--neon); }
-.cf-email:hover { color:var(--neon); }
-
-.cf-address {
-  display:flex; align-items:flex-start; gap:0.75rem;
-  margin-bottom:1.75rem;
-}
-.cf-address i { color:var(--neon); margin-top:3px; }
-.cf-address p { color:var(--text-muted); font-size:0.9rem; line-height:1.65; }
-.cf-address strong { color:#fff; }
-
-.cf-sociales { display:flex; gap:1rem; }
-.cf-sociales a { font-size:1.2rem; color:var(--text-muted); }
-.cf-sociales a:hover { color:var(--neon); }
-
-/* ================================================
    FOOTER
    ================================================ */
 .neon-bar {
@@ -1611,12 +1298,6 @@ footer {
   transition:opacity 0.65s ease, transform 0.65s ease;
 }
 .fade-up.visible { opacity:1; transform:translateY(0); }
-.d1 { transition-delay:.1s; }
-.d2 { transition-delay:.2s; }
-.d3 { transition-delay:.3s; }
-.d4 { transition-delay:.4s; }
-.d5 { transition-delay:.5s; }
-.d6 { transition-delay:.6s; }
 
 /* ================================================
    RESPONSIVE (Mobile First Adjustments)
@@ -1632,7 +1313,6 @@ footer {
   .contacto-grid { grid-template-columns: 1fr; gap: 2.5rem; }
   .footer-grid { grid-template-columns: 1fr 1fr; gap: 2.5rem; }
   .banner-content { padding: 2.5rem; }
-  .cf-icon { display: none; }
 }
 
 /* Teléfonos y tablets en vertical (<= 768px) */
@@ -1657,7 +1337,7 @@ footer {
 
   /* Contenedores y espaciados generales */
   .container { padding: 0 1.2rem; }
-  .section, .section-sm { padding: 3rem 0; }
+  .section { padding: 3rem 0; }
   .section-title {
     font-size: clamp(1.6rem, 6.5vw, 2.1rem);
     line-height: 1.22;
@@ -1839,30 +1519,6 @@ footer {
   .card-trabajo h4 { font-size: 0.95rem; }
   .card-trabajo span { font-size: 0.75rem; }
 
-  /* Banner Solicitar Servicio */
-  .bsrv-inner {
-    flex-direction: column;
-    text-align: center;
-    gap: 1.5rem;
-  }
-  .bsrv-text h2 {
-    font-size: clamp(1.45rem, 5.5vw, 1.9rem);
-    line-height: 1.22;
-  }
-  .bsrv-text p {
-    font-size: 0.92rem;
-    margin: 0 auto;
-  }
-  .bsrv-cta {
-    width: 100%;
-    flex-direction: column;
-    gap: 0.75rem;
-  }
-  .bsrv-cta .btn {
-    width: 100%;
-    justify-content: center;
-  }
-
   /* Google Reviews (Mobile) */
   .google-header-card {
     flex-direction: column;
@@ -1919,14 +1575,6 @@ footer {
     font-size: 0.88rem;
     padding: 0.65rem 1rem;
   }
-  .grid-testimonios {
-    grid-template-columns: 1fr;
-    gap: 1rem;
-    margin-top: 1.75rem;
-  }
-  .card-google-review {
-    padding: 1.35rem 1.15rem;
-  }
 
   /* Contacto */
   .contacto-grid {
@@ -1966,19 +1614,6 @@ footer {
     width: 100%;
     font-size: 0.95rem;
   }
-
-  /* Contacto Final */
-  .cf-inner {
-    flex-direction: column;
-    gap: 1.5rem;
-  }
-  .cf-text h2 {
-    font-size: clamp(1.4rem, 5.5vw, 1.8rem);
-    line-height: 1.22;
-  }
-  .cf-text > p { font-size: 0.9rem; }
-  .cf-phone { font-size: 1.3rem; }
-  .cf-address p { font-size: 0.85rem; }
 
   /* Footer */
   footer {
