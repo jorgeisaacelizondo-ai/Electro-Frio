@@ -1,14 +1,16 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-AR">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="theme-color" content="#050d1a" />
 
   <!-- ===================== SEO BÁSICO ===================== -->
-  <title>ElectroFrio | Electricidad y Refrigeración en La Rioja — Técnicos Matriculados</title>
-  <meta name="description" content="ElectroFrio: servicio técnico de electricidad y refrigeración en La Rioja, Argentina. Reparación de aires acondicionados, heladeras comerciales e instalaciones eléctricas. ☎ 380 434-9027." />
-  <meta name="keywords" content="electricista La Rioja, refrigeración La Rioja, reparación aire acondicionado La Rioja, técnico electricista La Rioja, instalaciones eléctricas La Rioja, heladera comercial La Rioja, mantenimiento preventivo aire acondicionado, ElectroFrio" />
+  <title>ElectroFrio | Electricidad y Refrigeración en La Rioja</title>
+  <meta name="description" content="ElectroFrio en La Rioja: técnicos matriculados en electricidad, aires acondicionados, heladeras, iluminación y domótica. Garantía escrita. ☎ 380 434-9027." />
+  <meta name="keywords" content="ElectroFrio, electricista La Rioja, refrigeración La Rioja, reparación aire acondicionado La Rioja, mantenimiento aire acondicionado La Rioja, heladera comercial La Rioja, instalaciones eléctricas La Rioja, iluminación LED La Rioja, reparación electrodomésticos La Rioja, cámaras de seguridad La Rioja, domótica La Rioja" />
+  <meta name="application-name" content="ElectroFrio" />
+  <meta name="apple-mobile-web-app-title" content="ElectroFrio" />
   <meta name="author" content="ElectroFrio" />
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
   <meta name="geo.region" content="AR-F" />
@@ -17,33 +19,40 @@
   <meta name="ICBM" content="-29.4118, -66.8519" />
 
   <!-- ===================== CANONICAL ===================== -->
-  <link rel="canonical" href="https://electro-frio.vercel.app/" />
+  <link rel="canonical" href="https://electrofriolr.com.ar/" />
 
   <!-- ===================== OPEN GRAPH ===================== -->
   <meta property="og:type"          content="website" />
   <meta property="og:site_name"     content="ElectroFrio" />
   <meta property="og:locale"        content="es_AR" />
-  <meta property="og:url"           content="https://electro-frio.vercel.app/" />
-  <meta property="og:title"         content="ElectroFrio | Electricidad y Refrigeración — La Rioja" />
-  <meta property="og:description"   content="Técnicos matriculados en electricidad y refrigeración. Reparación de aires acondicionados, heladeras comerciales e instalaciones eléctricas en La Rioja." />
-  <meta property="og:image"         content="https://electro-frio.vercel.app/assets/img/logo-Electrofrio.png" />
-  <meta property="og:image:alt"     content="Logo ElectroFrio — Electricidad y Refrigeración La Rioja" />
-  <meta property="og:image:width"   content="512" />
-  <meta property="og:image:height"  content="512" />
+  <meta property="og:url"           content="https://electrofriolr.com.ar/" />
+  <meta property="og:title"         content="ElectroFrio | Electricidad y Refrigeración en La Rioja" />
+  <meta property="og:description"   content="Técnicos matriculados en La Rioja: electricidad, aires acondicionados, heladeras comerciales, iluminación, cámaras y domótica. Garantía escrita." />
+  <meta property="og:image"         content="https://electrofriolr.com.ar/assets/img/og-image.png" />
+  <meta property="og:image:type"    content="image/png" />
+  <meta property="og:image:alt"     content="ElectroFrio — Electricidad y Refrigeración en La Rioja" />
+  <meta property="og:image:width"   content="1200" />
+  <meta property="og:image:height"  content="630" />
 
   <!-- ===================== TWITTER CARD ===================== -->
-  <meta name="twitter:card"         content="summary" />
-  <meta name="twitter:title"        content="ElectroFrio | Electricidad y Refrigeración — La Rioja" />
-  <meta name="twitter:description"  content="Técnicos matriculados. Reparación de aires, heladeras comerciales e instalaciones eléctricas en La Rioja." />
-  <meta name="twitter:image"        content="https://electro-frio.vercel.app/assets/img/logo-Electrofrio.png" />
+  <meta name="twitter:card"         content="summary_large_image" />
+  <meta name="twitter:url"          content="https://electrofriolr.com.ar/" />
+  <meta name="twitter:title"        content="ElectroFrio | Electricidad y Refrigeración en La Rioja" />
+  <meta name="twitter:description"  content="Técnicos matriculados en La Rioja: electricidad, aires acondicionados, heladeras comerciales, iluminación y domótica. ☎ 380 434-9027." />
+  <meta name="twitter:image"        content="https://electrofriolr.com.ar/assets/img/og-image.png" />
+  <meta name="twitter:image:alt"    content="ElectroFrio — Electricidad y Refrigeración en La Rioja" />
 
-  <!-- ===================== FAVICON ===================== -->
-  <link rel="icon"             type="image/png" href="/assets/img/logo-Electrofrio.png" />
-  <link rel="apple-touch-icon"                  href="/assets/img/logo-Electrofrio.png" />
+  <!-- ===================== FAVICON & PWA ===================== -->
+  <link rel="icon"             href="/favicon.ico" sizes="48x48" />
+  <link rel="icon"             type="image/png" sizes="48x48"   href="/favicon-48x48.png" />
+  <link rel="icon"             type="image/png" sizes="96x96"   href="/favicon-96x96.png" />
+  <link rel="icon"             type="image/png" sizes="192x192" href="/favicon-192x192.png" />
+  <link rel="apple-touch-icon" sizes="180x180"                  href="/apple-touch-icon.png" />
+  <link rel="manifest"         href="/site.webmanifest" />
 
   <!-- ===================== PRELOADS CRÍTICOS ===================== -->
   <link rel="preload" href="/assets/css/style.css" as="style" />
-  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" as="style" />
+  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,700&display=swap" as="style" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
@@ -68,129 +77,210 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "LocalBusiness",
-    "@id": "https://electro-frio.vercel.app/#business",
-    "name": "ElectroFrio",
-    "alternateName": "Electro Frio La Rioja",
-    "description": "Empresa riojana de servicios de electricidad y refrigeración. Técnicos superiores matriculados especializados en instalación y reparación de aires acondicionados, heladeras comerciales e instalaciones eléctricas.",
-    "url": "https://electro-frio.vercel.app/",
-    "logo": "https://electro-frio.vercel.app/assets/img/logo-Electrofrio.png",
-    "image": "https://electro-frio.vercel.app/assets/img/logo-Electrofrio.png",
-    "telephone": "+54-9-380-434-9027",
-    "email": "electrofrio@gmail.com",
-    "priceRange": "$$",
-    "currenciesAccepted": "ARS",
-    "paymentAccepted": "Cash, Credit Card, Debit Card, Mercado Pago, Bank Transfer",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "San Martín 375",
-      "addressLocality": "La Rioja",
-      "addressRegion": "La Rioja",
-      "addressCountry": "AR",
-      "postalCode": "F5300"
-    },
-    "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": -29.4118,
-      "longitude": -66.8519
-    },
-    "hasMap": "https://maps.app.goo.gl/eTM7RfKnZbjCNiLS8",
-    "openingHoursSpecification": [
+    "@graph": [
       {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
-        "opens": "08:00",
-        "closes": "18:00"
-      },
-      {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": "Saturday",
-        "opens": "09:00",
-        "closes": "13:00"
-      }
-    ],
-    "sameAs": [
-      "https://www.facebook.com/electrofriolr",
-      "https://www.instagram.com/electrofriolr",
-      "https://maps.app.goo.gl/eTM7RfKnZbjCNiLS8",
-      "https://maps.google.com/?cid=16905383072694696618"
-    ],
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "5.0",
-      "bestRating": "5",
-      "worstRating": "1",
-      "ratingCount": "10"
-    },
-    "areaServed": {
-      "@type": "City",
-      "name": "La Rioja",
-      "containedInPlace": {
-        "@type": "AdministrativeArea",
-        "name": "La Rioja, Argentina"
-      }
-    },
-    "serviceType": [
-      "Electricidad",
-      "Refrigeración",
-      "Iluminación",
-      "Electrodomésticos (Reparación / Retiro)",
-      "Tecnologías (Cámaras, Routers, etc.)",
-      "Domótica"
-    ],
-    "foundingDate": "2014",
-    "numberOfEmployees": {
-      "@type": "QuantitativeValue",
-      "minValue": 2,
-      "maxValue": 5
-    }
-  }
-  </script>
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "¿Cómo solicito un presupuesto o visita técnica?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Podés escribirnos directamente por WhatsApp indicando el tipo de equipo, la falla o la instalación que necesitás. Te responderemos a la brevedad para coordinar la visita y brindarte un presupuesto transparente sin costos ocultos."
+        "@type": "WebSite",
+        "@id": "https://electrofriolr.com.ar/#website",
+        "name": "ElectroFrio",
+        "alternateName": ["ElectroFrío", "Electro Frio", "ElectroFrio La Rioja"],
+        "url": "https://electrofriolr.com.ar/",
+        "description": "Venta y servicios de electricidad y refrigeración en La Rioja, Argentina. Técnicos matriculados.",
+        "inLanguage": "es-AR",
+        "publisher": {
+          "@id": "https://electrofriolr.com.ar/#business"
         }
       },
       {
-        "@type": "Question",
-        "name": "¿Los trabajos y reparaciones tienen garantía?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Sí, absolutamente todos nuestros servicios cuentan con garantía escrita. Trabajamos con técnicos matriculados bajo normas de seguridad oficiales y utilizamos repuestos e insumos de primera calidad."
+        "@type": ["LocalBusiness", "HVACBusiness", "Electrician"],
+        "@id": "https://electrofriolr.com.ar/#business",
+        "name": "ElectroFrio",
+        "alternateName": ["ElectroFrío", "ElectroFrio La Rioja"],
+        "description": "Empresa riojana de servicios de electricidad y refrigeración. Técnicos superiores matriculados especializados en aires acondicionados, heladeras comerciales, instalaciones eléctricas, iluminación LED, electrodomésticos, cámaras de seguridad y domótica.",
+        "url": "https://electrofriolr.com.ar/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://electrofriolr.com.ar/assets/img/logo-Electrofrio.png",
+          "width": 1171,
+          "height": 392
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://electrofriolr.com.ar/assets/img/og-image.png",
+          "width": 1200,
+          "height": 630
+        },
+        "telephone": "+54-9-380-434-9027",
+        "email": "electrofrio@gmail.com",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+54-9-380-434-9027",
+          "contactType": "customer service",
+          "areaServed": "AR",
+          "availableLanguage": "Spanish"
+        },
+        "priceRange": "$$",
+        "currenciesAccepted": "ARS",
+        "paymentAccepted": "Cash, Credit Card, Debit Card, Mercado Pago, Bank Transfer",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "San Martín 375",
+          "addressLocality": "La Rioja",
+          "addressRegion": "La Rioja",
+          "addressCountry": "AR",
+          "postalCode": "F5300"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -29.4118,
+          "longitude": -66.8519
+        },
+        "hasMap": "https://maps.app.goo.gl/eTM7RfKnZbjCNiLS8",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+            "opens": "08:00",
+            "closes": "18:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": "Saturday",
+            "opens": "09:00",
+            "closes": "13:00"
+          }
+        ],
+        "sameAs": [
+          "https://www.facebook.com/electrofriolr",
+          "https://www.instagram.com/electrofriolr",
+          "https://maps.app.goo.gl/eTM7RfKnZbjCNiLS8",
+          "https://maps.google.com/?cid=16905383072694696618"
+        ],
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "5.0",
+          "bestRating": "5",
+          "worstRating": "1",
+          "ratingCount": "10"
+        },
+        "areaServed": {
+          "@type": "City",
+          "name": "La Rioja",
+          "containedInPlace": {
+            "@type": "AdministrativeArea",
+            "name": "La Rioja, Argentina"
+          }
+        },
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Servicios de Electricidad y Refrigeración",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Electricidad",
+                "description": "Instalaciones monofásicas y trifásicas, tableros eléctricos, cableados, mantenimiento y solución de fallas o cortocircuitos."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Refrigeración",
+                "description": "Instalación, mantenimiento preventivo y reparación de aires acondicionados, heladeras familiares y comerciales, y cámaras de frío."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Iluminación",
+                "description": "Diseño y colocación de luminarias LED, iluminación residencial, comercial, de jardines y proyectos de bajo consumo."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Electrodomésticos (Reparación / Retiro)",
+                "description": "Diagnóstico y reparación técnica de lavarropas, hornos, microondas y equipos del hogar con servicio de retiro a domicilio."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Tecnologías (Cámaras, Routers, etc.)",
+                "description": "Instalación de cámaras de seguridad CCTV, configuración de redes Wi-Fi, routers, repetidores y puntos de red."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Domótica",
+                "description": "Automatización y control inteligente de iluminación, climatización, accesos y dispositivos desde el smartphone."
+              }
+            }
+          ]
+        },
+        "foundingDate": "2014",
+        "numberOfEmployees": {
+          "@type": "QuantitativeValue",
+          "minValue": 2,
+          "maxValue": 5
         }
       },
       {
-        "@type": "Question",
-        "name": "¿Atienden urgencias en heladeras comerciales y locales?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Sí, damos prioridad inmediata a locales comerciales, restaurantes y supermercados para evitar pérdidas de mercadería por fallas en heladeras exhibidoras, bateas o cámaras frigoríficas."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "¿Qué medios de pago reciben?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Aceptamos transferencias bancarias, Mercado Pago, efectivo y tarjetas de débito o crédito. Emitimos comprobantes oficiales por cada servicio brindado."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "¿Cuál es la zona de cobertura en La Rioja?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Cubrimos toda la ciudad de La Rioja Capital y alrededores, atendiendo domicilios particulares, comercios, complejos gastronómicos e industrias."
-        }
+        "@type": "FAQPage",
+        "@id": "https://electrofriolr.com.ar/#faq",
+        "url": "https://electrofriolr.com.ar/#faq",
+        "isPartOf": {
+          "@id": "https://electrofriolr.com.ar/#website"
+        },
+        "inLanguage": "es-AR",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Cómo solicito un presupuesto o visita técnica?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Podés escribirnos directamente por WhatsApp indicando el tipo de equipo, la falla o la instalación que necesitás. Te responderemos a la brevedad para coordinar la visita y brindarte un presupuesto transparente sin costos ocultos."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Los trabajos y reparaciones tienen garantía?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí, absolutamente todos nuestros servicios cuentan con garantía escrita. Trabajamos con técnicos matriculados bajo normas de seguridad oficiales y utilizamos repuestos e insumos de primera calidad."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Atienden urgencias en heladeras comerciales y locales?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí, damos prioridad inmediata a locales comerciales, restaurantes y supermercados para evitar pérdidas de mercadería por fallas en heladeras exhibidoras, bateas o cámaras frigoríficas."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Qué medios de pago reciben?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Aceptamos transferencias bancarias, Mercado Pago, efectivo y tarjetas de débito o crédito. Emitimos comprobantes oficiales por cada servicio brindado."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cuál es la zona de cobertura en La Rioja?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Cubrimos toda la ciudad de La Rioja Capital y alrededores, atendiendo domicilios particulares, comercios, complejos gastronómicos e industrias."
+            }
+          }
+        ]
       }
     ]
   }
@@ -270,8 +360,8 @@
   <div class="container header-inner">
 
     <!-- Logo -->
-    <a href="#inicio" class="logo">
-      <img src="/assets/img/logo-Electrofrio.png" alt="ElectroFrio" />
+    <a href="#inicio" class="logo" aria-label="ElectroFrio — Inicio">
+      <img src="/assets/img/logo-Electrofrio.png" alt="ElectroFrio — Electricidad y Refrigeración en La Rioja" />
     </a>
 
     <!-- Nav escritorio -->
@@ -302,6 +392,7 @@
 <!-- ============================================================
      HERO
      ============================================================ -->
+<main id="contenido-principal">
 <section id="inicio">
   <div id="hero">
     <!-- Fondo: video -->
@@ -705,7 +796,7 @@
               <i class="fa-solid fa-star"></i>
             </div>
           </div>
-          <span class="ghc-sub">Calificación promedio en Google Reviews · <strong>ELECTROFRÍA</strong></span>
+          <span class="ghc-sub">Calificación promedio en Google Reviews · <strong>ELECTROFRÍO</strong></span>
         </div>
       </div>
       <div class="ghc-actions">
@@ -904,6 +995,7 @@
     </div>
   </div>
 </section>
+</main>
 
 
 
@@ -959,17 +1051,17 @@
             </a>
           </li>
           <li>
-            <a href="#">
+            <a href="https://maps.app.goo.gl/eTM7RfKnZbjCNiLS8" target="_blank" rel="noopener">
               <i class="fa-solid fa-location-dot"></i> San Martín 375 — La Rioja
             </a>
           </li>
           <li>
-            <a href="#">
+            <a href="#contacto">
               <i class="fa-solid fa-clock"></i> Lun–Vie 8:00–18:00
             </a>
           </li>
           <li>
-            <a href="#">
+            <a href="#contacto">
               <i class="fa-solid fa-clock"></i> Sáb 9:00–13:00
             </a>
           </li>
